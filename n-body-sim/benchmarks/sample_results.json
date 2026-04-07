@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "particle_counts": [128, 256, 384],
+    "n_steps": 24,
+    "dt": 0.01,
+    "seed": 42
+  },
+  "import_errors": {},
+  "rows": [
+    {
+      "particles": 128,
+      "pure": 0.119,
+      "nuitka": 0.087,
+      "cython": 0.058,
+      "correctness": {
+        "pure": true,
+        "nuitka": true,
+        "cython": true
+      }
+    },
+    {
+      "particles": 256,
+      "pure": 0.471,
+      "nuitka": 0.341,
+      "cython": 0.226,
+      "correctness": {
+        "pure": true,
+        "nuitka": true,
+        "cython": true
+      }
+    },
+    {
+      "particles": 384,
+      "pure": 1.081,
+      "nuitka": 0.761,
+      "cython": 0.514,
+      "correctness": {
+        "pure": true,
+        "nuitka": true,
+        "cython": true
+      }
+    }
+  ]
+}

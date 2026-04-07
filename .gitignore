@@ -1,0 +1,5 @@
+.DS_Store
+.cache
+.ruff_cache
+.agent
+nuitka-crash-report.xml

@@ -1,0 +1,14 @@
+.venv/
+build/
+dist/
+*.egg-info/
+*.so
+*.dylib
+*.py{odic}
+__pycache__/
+.pytest_cache/
+output/
+build_artifacts/
+.DS_Store
+src/**/*.c
+src/**/*.pyi
