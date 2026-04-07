@@ -13,6 +13,7 @@ CCFLAGS="-O3" python -m nuitka \
   --module \
 	--lto=yes \
   --output-dir="$OUT" \
+	--disable-cache=all \
   "$SRC_OUT/sim_nuitka_compiled.py"
 
 printf 'Nuitka build complete.\n'
